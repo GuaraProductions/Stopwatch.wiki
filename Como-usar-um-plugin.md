@@ -14,7 +14,7 @@
 <ol>
 <li>No editor do Godot, adicione um nó do tipo <code inline="">Stopwatch</code> à sua cena.</li>
 <li>Configure suas propriedades conforme necessário (exemplo: <code inline="">autostart</code>, <code inline="">process_callback</code>, etc.).</li>
-<li>Utilize os métodos disponíveis para controlar e obter informações sobre o tempo decorrido.</li>
+<li>Utilize os métodos e sinais disponíveis para controlar e obter informações sobre o tempo decorrido.</li>
 </ol>
 <h2>Propriedades</h2>
 
