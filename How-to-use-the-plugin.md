@@ -14,7 +14,7 @@
 <ol>
 <li>In the Godot editor, add a <code inline="">Stopwatch</code> node to your scene.</li>
 <li>Configure its properties as needed (e.g., <code inline="">autostart</code>, <code inline="">process_callback</code>, etc.).</li>
-<li>Use the available methods to control and retrieve information about elapsed time.</li>
+<li>Use the available methods and signals to control and retrieve information about elapsed time.</li>
 </ol>
 <h2>Properties</h2>
 
